@@ -1,0 +1,81 @@
+# About
+This file contains translation languages and GUI configuration.
+# Translation
+The translation contains format: `"key"`:`"translation"`.
+Any language key must contain the beginning of `"gui."`.
+# Guis
+
+Below is an example of a custom GUI
+```json
+ {
+  "guis": {
+    "example": {
+      "sound": "ENTITY_EXPERIENCE_ORB_PICKUP:2:0.5",
+      "title": "!!! ALL LINES SUPPORTED Placeholders like %placeholder_1%",
+      "icons": [
+        {
+          "id": "1",
+          "displayName": "Display_Name",
+          "material": "PAPER",
+          "lore": [
+            "line1",
+            "line2",
+            "line3"
+          ],
+          "pattern": "button",
+          "actions": [
+            "open:example",
+            "command:say Hello world"
+          ],
+          "sound": "ENTITY_EXPERIENCE_ORB_PICKUP:0.5:2"
+        }
+      ],
+      "map": [
+        "0 0 0 0 0 0 0 0 0",
+        "0 0 0 1 1 1 0 0 0",
+        "0 0 0 0 0 0 0 0 0"
+      ]
+    }
+  }
+}
+```
+```json
+{
+  "guis": {
+    "key_1": {/*gui_data_1*/},
+    "key_2": {/*gui_data_2*/},
+    "key_3": {/*gui_data_3*/}
+  }
+}
+```
+# GUI
+`sound`: The sound that will be produced when you click on any icon. Format: `sound`:`volume`:`pitch`. List: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html  
+`title`: Inventory title.  
+`icons`: Array of icons. Here the icons that will be used in the gui are initiated.  
+`map`: Map of icon locations, by ID.
+# Icon
+```json
+{
+  "id": "1",
+  "displayName": "Display_Name",
+  "material": "PAPER",
+  "lore": [
+    "line1",
+    "line2",
+    "line3"
+  ],
+  "pattern": "button",
+  "actions": [
+    "open:example",
+    "command:say Hello world"
+  ],
+  "sound": "ENTITY_EXPERIENCE_ORB_PICKUP:0.5:2"
+}
+```
+`id`: Icon id.  
+`displayName`: Icon display name.  
+`material`: Icon item material. Material list: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html  
+`lore`: Icon item lore.  
+`pattern`: Icon behavior. Many icons can be reserved as system icons for the plugin to work; they are marked in this field.  
+`actions`: Performing actions after clicking an icon. `open:%gui_name%`,`command:%my_command%`.  
+`sound`: Sound when pressing an icon. Takes precedence and replaces the sound that is selected for the entire GUI.  
