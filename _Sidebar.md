@@ -7,12 +7,12 @@
 
 <h2>⚒️ Configs</h2>
 <ul>
-<li>⌨ <a href="https://github.com/Azlagor322/LiteMatter/wiki/config">config.json</a></li>
-<li>⌨ <a href="https://github.com/Azlagor322/LiteMatter/wiki/customization">customization.json</a></li>
+<li>⌨ <a href="https://github.com/Azlagor322/LiteMatter/wiki/Config">config.json</a></li>
+<li>⌨ <a href="https://github.com/Azlagor322/LiteMatter/wiki/Customization">customization.json</a></li>
 </ul>
 
 <h2>🪄 Other</h2>
 <ul>
-<li>⌨ <a href="https://github.com/Azlagor322/LiteMatter/wiki/lite_items">lite_items</a></li>
-<li>⌨ <a href="https://github.com/Azlagor322/LiteMatter/wiki/animations">animations</a></li>
+<li>⌨ <a href="https://github.com/Azlagor322/LiteMatter/wiki/Lite_items">lite_items</a></li>
+<li>⌨ <a href="https://github.com/Azlagor322/LiteMatter/wiki/Animations">animations</a></li>
 </ul>
