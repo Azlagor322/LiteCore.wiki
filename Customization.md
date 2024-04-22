@@ -47,7 +47,9 @@ Below is an example of a custom GUI
     "key_3": {/*gui_data_3*/}
   }
 }
-```
+```  
+<img src="https://imgur.com/CI5oI1V.png" alt="drawing" width="500"/>  
+
 # GUI
 `sound`: The sound that will be produced when you click on any icon. Format: `sound`:`volume`:`pitch`. List: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html  
 `title`: Inventory title.  
