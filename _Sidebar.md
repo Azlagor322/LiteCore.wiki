@@ -15,4 +15,5 @@
 <ul>
 <li>⌨ <a href="https://github.com/Azlagor322/LiteCore/wiki/Lite_items">lite_items</a></li>
 <li>⌨ <a href="https://github.com/Azlagor322/LiteCore/wiki/Animations">animations</a></li>
+<li>⌨ <a href="https://github.com/Azlagor322/LiteCore/wiki/Utils">Utils</a></li>
 </ul>
