@@ -17,6 +17,7 @@ Below is an example of a custom GUI
           "id": "1",
           "displayName": "Display_Name",
           "material": "PAPER",
+          "custom_model_data": "1001",
           "lore": [
             "line1",
             "line2",
@@ -77,6 +78,7 @@ Below is an example of a custom GUI
 `id`: Icon id.  
 `displayName`: Icon display name.  
 `material`: Icon item material. Material list: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html  
+`custom_model_data`: Custom item model  
 `lore`: Icon item lore.  
 `pattern`: Icon behavior. Many icons can be reserved as system icons for the plugin to work; they are marked in this field.  
 `actions`: Performing actions after clicking an icon. `open:%gui_name%`,`command:%my_command%`.  
