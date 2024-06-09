@@ -9,6 +9,7 @@
 <ul>
 <li>⌨ <a href="https://github.com/Azlagor322/LiteCore/wiki/Config">config.json</a></li>
 <li>⌨ <a href="https://github.com/Azlagor322/LiteCore/wiki/Customization">customization.json</a></li>
+<li>⌨ <a href="https://github.com/Azlagor322/LiteCore/wiki/Levels">levels.json</a></li>
 </ul>
 
 <h2>🪄 Other</h2>
