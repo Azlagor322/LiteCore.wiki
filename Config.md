@@ -7,4 +7,4 @@ The config includes a number of required parameters:
 `time_format`: Allows you to set a custom time display.  
 • Example (1day 15min 20sec): `"%days_d %%hours_h %%minutes_min %%seconds_sec %"` - will show you `1d 15min 20sec`  
 • Example (1day 15min 20sec): `"%days_days:%%hours_h %%minutes_minutes:%%seconds_seconds%"` - will show you `1days:15minutes:20seconds`  
-• Example (1day 15min 20sec): `"%days_DD(day) %%hours_HH(hour) %%minutes_MM(minute)%%seconds_SS(second)%"` - will show you `1DD(day):15MM(minute):20SS(second)`  
+• Example (1day 15min 20sec): `"%days_DD(day) %%hours_HH(hour) %%minutes_MM(minute) %%seconds_SS(second) %"` - will show you `1DD(day) 15MM(minute) 20SS(second)`  
