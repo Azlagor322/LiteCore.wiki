@@ -4,3 +4,15 @@ Some plugins allow you to execute commands when performing actions
 Placeholders:  
 `%random_MIN_MAX%` - get a random number. (Example: `%random_0_5%` - can generate numbers `0`,`1`,`2`,`3`,`4`,`5`)  
 `%randomlist_ELEMENT1_ELEMENT2_ELEMENT3_...%` - get a random element. (Example: `%randomlist_one_two_three%` - can generate `one`,`two`,`three`)  
+
+# Title progress generator
+This placeholder allows you to fill in the progress in the form of a line.
+```text
+%litecore_line[size=10,s1={#5B9EE7}§m ,s2=§8§m ,l={#5B9EE7}🌢 ,r= {#5B9EE7}🌢,data=water]%
+```
+<img src="https://imgur.com/gzRyean.png" alt="drawing" width="600"/>.  
+`l`/`r` - symbols of the left/right side  
+`s1` - full placeholder character  
+`s2` - empty placeholder character  
+`size` - line length  
+`data` - what data will be transferred to the progress
