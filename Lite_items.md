@@ -25,7 +25,8 @@ Data - allows you to encode an item into a set of characters. This approach allo
         "lore":[
           "Hello!",
           "This is my log =)"
-        ]
+        ],
+        "head_url": "f2f52f927efffd5d6cdb4ee6b78f9b54adbd02fe723445609d939b92523b6f67"
       }
     }
 ``` 
