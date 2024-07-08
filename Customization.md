@@ -18,6 +18,7 @@ Below is an example of a custom GUI
           "displayName": "Display_Name",
           "material": "PAPER",
           "custom_model_data": "1001",
+          "head_url": "f2f52f927efffd5d6cdb4ee6b78f9b54adbd02fe723445609d939b92523b6f67",
           "lore": [
             "line1",
             "line2",
