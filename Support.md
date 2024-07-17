@@ -1,7 +1,8 @@
 # Verification
 In order to receive support, you need to verify in the official discord channel: https://discord.gg/PgDfrQx22f  
 After verification, you will receive the keys of your plugins (the bot will tell you in a private message where to get keys)  
-Next, enter the command on your server `/lfish core input_key [your_key]` (or `/lfarm`,`/ldungeon`...)
+# Insert Key
+Enter the command on your server `/lfish core input_key [your_key]` (or `/lfarm`,`/ldungeon`...)
 # Support
 After verification, you can contact the staff and they will definitely help you! You can ask for help both in open channels and open a ticket  
 # Easy support
