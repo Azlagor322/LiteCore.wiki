@@ -3,6 +3,7 @@
 <h2>🏠 General</h2>
 <ul>
 <li>🔌 <a href="https://github.com/Azlagor322/LiteCore/wiki/About">About</a></li>
+<li>🔌 <a href="https://github.com/Azlagor322/LiteCore/wiki/Support">Support Plugins</a></li>
 </ul>
 
 <h2>⚒️ Configs</h2>
