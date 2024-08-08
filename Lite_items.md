@@ -2,7 +2,8 @@
 Lite Item - a text data model that allows you to describe Minecraft items.  
 You can create an item in two types.  
 
-
+To get item data, pick it up and enter the command: `/[plugin_name] core data`  
+Data - allows you to encode an item into a set of characters. This approach allows you to save all internal NBT data.
 ```json
 {
   "lite_item":
@@ -12,8 +13,6 @@ You can create an item in two types.
   }
 }
 ```
-    
-Data - allows you to encode an item into a set of characters. This approach allows you to save all internal NBT data.
 
 ```json
     {
