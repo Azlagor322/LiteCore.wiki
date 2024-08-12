@@ -13,11 +13,17 @@ Examples of level configurations
     },
     {
       "display_name": "{#97ADA5}Rank C",
-      "need_exp": 200
+      "need_exp": 200,
+      "rewards": [
+        "/money give %player_name% 500"
+      ]
     },
     {
       "display_name": "{#C5DB6D}Rank B",
-      "need_exp": 500
+      "need_exp": 500,
+      "rewards": [
+        "/money give %player_name% 1000"
+      ]
     }
   ],
   "new_level_msg": "Congratulations! You have reached %level_name%!"
@@ -47,3 +53,4 @@ Examples of level configurations
 `display_name`: Level display name.  
 `need_exp`: The required amount of experience at which the player will up to the next level
 `new_level_msg`: The message that the player will see when leveling up
+`rewards`: [Dispatch command](https://github.com/Azlagor322/LiteCore/wiki/Utils)
