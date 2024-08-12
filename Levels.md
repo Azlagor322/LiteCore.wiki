@@ -52,5 +52,5 @@ Examples of level configurations
 
 `display_name`: Level display name.  
 `need_exp`: The required amount of experience at which the player will up to the next level
-`new_level_msg`: The message that the player will see when leveling up
+`new_level_msg`: The message that the player will see when leveling up  
 `rewards`: [Dispatch command](https://github.com/Azlagor322/LiteCore/wiki/Utils)
