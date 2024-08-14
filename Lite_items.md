@@ -26,7 +26,8 @@ Data - allows you to encode an item into a set of characters. This approach allo
           "This is my log =)"
         ],
         "head_url": "f2f52f927efffd5d6cdb4ee6b78f9b54adbd02fe723445609d939b92523b6f67",
-        "custom_model_data": "1001"
+        "custom_model_data": "1001",
+        "compare": "data,material,display_name,lore"
       }
     }
 ``` 
@@ -34,4 +35,6 @@ Data - allows you to encode an item into a set of characters. This approach allo
 # Compare
 The comparison occurs with all the fields you specified.
 For example, if you specified `material: "OAK_LOG"` then all items with this material will be confirmed.  
-If you specified the `material: "OAK_LOG"`, and `display_name: "My log"` then all items with this material and display name including color will be confirmed.
+If you specified the `material: "OAK_LOG"`, and `display_name: "My log"` then all items with this material and display name including color will be confirmed.  
+
+`compare` field allows you to compare objects based on certain fields (`data`,`material`,`display_name`,`lore`)
