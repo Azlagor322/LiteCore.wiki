@@ -22,3 +22,7 @@ This placeholder allows you to fill in the progress in the form of a line.
 `s2` - empty placeholder character  
 `size` - line length  
 `data` - what data will be transferred to the progress
+
+# Message Manager
+You can send the title to players, set the text for `sendTitle(Title Text, Subtitle Text)`  
+Example: ` "gui.haveInsomnia": "sendTitle(§cYou have insomnia,§7Do you need medication)"`
