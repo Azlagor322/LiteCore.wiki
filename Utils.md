@@ -14,6 +14,7 @@ The plugin contains internal commands. They are not initialized on the server, b
 | close_inventory | Closes the player's inventory   |
 | plugin_message  | Send message with plugin prefix |
 | message         | Send message                    |
+| server_message  | Send message to all players     |
 
 # Title progress generator
 This placeholder allows you to fill in the progress in the form of a line.
