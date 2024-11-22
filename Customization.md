@@ -29,6 +29,9 @@ Below is an example of a custom GUI
             "open:example",
             "command:say Hello world"
           ],
+          "modifications":[
+            "hide_tooltip"
+          ],
           "sound": "ENTITY_EXPERIENCE_ORB_PICKUP:0.5:2"
         }
       ],
