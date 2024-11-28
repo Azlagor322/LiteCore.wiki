@@ -37,7 +37,7 @@ Data - allows you to encode an item into a set of characters. This approach allo
     }
 ``` 
 `use_sounds` - plays sounds when using an item (Plugin use logic)  
-`damage` - how many items to pick up or durability when used
+`damage` - how many items to pick up or durability when used. Supports random values: `damage`:`"1-10"`
 
 # Compare
 The comparison occurs with all the fields you specified.
