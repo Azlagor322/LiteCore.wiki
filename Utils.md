@@ -31,3 +31,20 @@ This placeholder allows you to fill in the progress in the form of a line.
 # Message Manager
 You can send the title to players, set the text for `sendTitle(Title Text, Subtitle Text)` or `sendActionBar(Message)`
 Example: ` "gui.haveInsomnia": "sendTitle(§cYou have insomnia,§7Do you need medication)"`
+
+# LiteAnimation
+The module allows you to play sounds and particles  
+```json
+    {
+      "lite_animation": 
+      {
+        "sound_1": "ENTITY_ITEM_PICKUP",
+        "sound_2": "ENTITY_ITEM_PICKUP:1:1",
+        "particle_1": "COMPOSTER",
+        "particle_2": "COMPOSTER:20",
+        "particle_3": "COMPOSTER:20:0.5:0.5:0.5"
+      }
+}
+``` 
+Sound format: `sound_name`:`vol`:`pitch`  
+Particle format: `particle_name`:`amount`:`offset_x:`offset_y`:`offset_z`  

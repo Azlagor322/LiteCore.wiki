@@ -27,10 +27,17 @@ Data - allows you to encode an item into a set of characters. This approach allo
         ],
         "head_url": "f2f52f927efffd5d6cdb4ee6b78f9b54adbd02fe723445609d939b92523b6f67",
         "custom_model_data": "1001",
-        "compare": "data,material,display_name,lore,custom_model_data"
+        "compare": "data,material,display_name,lore,custom_model_data",
+        "use_sounds":[
+          "ENTITY_SHEEP_SHEAR",
+          "ENTITY_SHEEP_SHEAR:0.5:2"
+        ],
+        "damage": 10
       }
     }
 ``` 
+`use_sounds` - plays sounds when using an item (Plugin use logic)  
+`damage` - how many items to pick up or durability when used
 
 # Compare
 The comparison occurs with all the fields you specified.
