@@ -40,8 +40,49 @@ Data - allows you to encode an item into a set of characters. This approach allo
 `damage` - how many items to pick up or durability when used. Supports random values: `damage`:`"1-10"`
 
 # Compare
-The comparison occurs with all the fields you specified.
+There may be a problem that the plugin identifies item that you created. But player can rename it and then plugin may incorrectly recognize this model.
+To do this, you can compare only certain fields.
 For example, if you specified `material: "OAK_LOG"` then all items with this material will be confirmed.  
 If you specified the `material: "OAK_LOG"`, and `display_name: "My log"` then all items with this material and display name including color will be confirmed.  
 
 `compare` field allows you to compare objects based on certain fields (`data`,`material`,`display_name`,`lore`, `custom_model_data`)
+
+`Example:`  
+You added a new item via the GUI in the game and if it contains custom NBT tags and parameters, then its data model will be created.  
+In this case, if you rename the item in game or lower its durability, it will be considered a completely different item.
+```json
+{
+  "seed_item": {
+    "data": "rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8...",
+    "amount": "1"
+  }
+}
+``` 
+To solve this problem, you can use the internal LiteCore toolkit that is included in each plugin.
+Take the item in your hand and use command /[your_plugin] core data. Like /lfarm core data
+<img src="https://imgur.com/SEeadvr.png" alt="drawing" width="500"/>  
+Now I click on the data I need, copy it and paste it into my model instead of data  
+```json
+{
+  "seed_item": {
+    "amount": "1",
+    "material":"WHEAT_SEEDS",
+    "display_name":"§fトマトの種",
+    "custom_model_data":"10009"
+  }
+}
+``` 
+Now the plugin compares only these parameters: amount, material, display_name and custom_model_data  
+But the player can rename the item, so I will add a comparison only by the parameter that is not available to players. In my case, it is the texture model  
+```json
+{
+  "seed_item": {
+    "amount": "1",
+    "material":"WHEAT_SEEDS",
+    "display_name":"§fトマトの種",
+    "custom_model_data":"10009",
+    "compare": "custom_model_data"
+  }
+}
+``` 
+Now through the GUI I am given a seed item with a custom name and texture, but the plugin will identify all items with the same ID.
