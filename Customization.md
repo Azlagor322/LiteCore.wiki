@@ -39,6 +39,14 @@ Below is an example of a custom GUI
         "0 0 0 0 0 0 0 0 0",
         "0 0 0 1 1 1 0 0 0",
         "0 0 0 0 0 0 0 0 0"
+      ],
+      "map_bedrock": [
+        "0 0 0 0 0 0",
+        "0 0 0 0 0 0",
+        "0 1 1 1 1 0",
+        "0 1 1 1 1 0",
+        "0 0 0 0 0 0",
+        "0 0 0 0 0 0"
       ]
     }
   }
@@ -53,7 +61,10 @@ Below is an example of a custom GUI
   }
 }
 ```  
-<img src="https://imgur.com/CI5oI1V.png" alt="drawing" width="500"/>  
+`Java`  
+<img src="https://imgur.com/CI5oI1V.png" alt="drawing" width="300"/>  
+`Bedrock`  
+<img src="https://imgur.com/EcM8BYR.png" alt="drawing" width="300"/>  
 
 # GUI
 `sound`: The sound that will be produced when you click on any icon. Format: `sound`:`volume`:`pitch`. List: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html  
