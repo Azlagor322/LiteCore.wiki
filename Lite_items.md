@@ -32,7 +32,10 @@ Data - allows you to encode an item into a set of characters. This approach allo
           "ENTITY_SHEEP_SHEAR",
           "ENTITY_SHEEP_SHEAR:0.5:2"
         ],
-        "damage": 10
+        "damage": 10,
+        "nbt": {
+          "plugin_name:log_key": "oak_log"
+        }
       }
     }
 ``` 
